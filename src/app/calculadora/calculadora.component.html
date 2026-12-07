@@ -1,0 +1,42 @@
+<main class="calculator-page">
+  <section class="calculator" aria-labelledby="calculator-title">
+    <header class="calculator-header">
+      <div>
+        <p class="eyebrow">CÁLCULO SENCILLO</p>
+        <h1 id="calculator-title">Calculadora</h1>
+      </div>
+      <span class="calculator-mark" aria-hidden="true">±</span>
+    </header>
+
+    <output
+      class="display"
+      [class.display-error]="hayError"
+      aria-label="Pantalla"
+      aria-live="polite"
+    >{{ pantalla }}</output>
+
+    <div class="keypad" aria-label="Teclado de la calculadora">
+      <button class="key key-clear" type="button" (click)="borrar()" aria-label="Borrar todo">Borrar</button>
+      <button class="key key-operator" type="button" (click)="seleccionarOperador('/')" aria-label="Dividir">÷</button>
+
+      <button class="key" type="button" (click)="agregarDigito('7')">7</button>
+      <button class="key" type="button" (click)="agregarDigito('8')">8</button>
+      <button class="key" type="button" (click)="agregarDigito('9')">9</button>
+      <button class="key key-operator" type="button" (click)="seleccionarOperador('*')" aria-label="Multiplicar">×</button>
+
+      <button class="key" type="button" (click)="agregarDigito('4')">4</button>
+      <button class="key" type="button" (click)="agregarDigito('5')">5</button>
+      <button class="key" type="button" (click)="agregarDigito('6')">6</button>
+      <button class="key key-operator" type="button" (click)="seleccionarOperador('-')" aria-label="Restar">−</button>
+
+      <button class="key" type="button" (click)="agregarDigito('1')">1</button>
+      <button class="key" type="button" (click)="agregarDigito('2')">2</button>
+      <button class="key" type="button" (click)="agregarDigito('3')">3</button>
+      <button class="key key-operator" type="button" (click)="seleccionarOperador('+')" aria-label="Sumar">+</button>
+
+      <button class="key key-zero" type="button" (click)="agregarDigito('0')">0</button>
+      <button class="key" type="button" (click)="agregarDecimal()" aria-label="Punto decimal">.</button>
+      <button class="key key-equals" type="button" (click)="calcularResultado()" aria-label="Resultado">=</button>
+    </div>
+  </section>
+</main>

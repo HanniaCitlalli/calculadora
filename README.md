@@ -2,6 +2,14 @@
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
 
+## Funcionalidad
+
+La aplicación ofrece una calculadora con suma, resta, multiplicación, división, decimales y borrado. La división entre cero muestra un mensaje en pantalla; Borrar reinicia la operación.
+
+- `src/app/calculadora/calculadora.component.*`: interfaz y estado de la calculadora.
+- `src/app/calculadora/calculadora.service.ts`: operaciones aritméticas y resultado tipado para controlar errores.
+- `src/app/app.ts` y `src/app/app.html`: integran la calculadora en la aplicación standalone.
+
 ## Development server
 
 To start a local development server, run:
